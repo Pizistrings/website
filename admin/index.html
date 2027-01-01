@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Pizi Admin</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:16px/1.5 system-ui,sans-serif;background:#f9f7f3;color:#161310}
+main{max-width:640px;margin:0 auto;padding:16px 16px 120px}h1{font-size:22px}
+input,select,textarea,button{font:inherit;width:100%;padding:10px;border:1px solid #cfc0ad;border-radius:6px;background:#fff;color:inherit}
+input[type=checkbox]{width:auto}textarea{min-height:90px}button{cursor:pointer;width:auto}
+button.main{background:#161310;color:#fff;border-color:#161310}
+label{display:block;font-size:13px;font-weight:600;margin:10px 0 0}
+nav{display:flex;gap:6px;overflow-x:auto;padding:8px 0}nav button{white-space:nowrap}nav button[aria-current=true]{background:#161310;color:#fff}
+.card{background:#fff;border:1px solid #e3d9cb;border-radius:10px;padding:12px;margin:12px 0}
+.card img{max-width:140px;max-height:160px;display:block;margin:6px 0;border-radius:6px}
+.row{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+#bar{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:1px solid #cfc0ad;padding:10px 16px;display:flex;gap:10px;align-items:center;justify-content:center}
+#msg{min-height:24px;font-weight:600}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<main>
+<h1>Pizi Stringarts — Admin</h1>
+<p id="msg" role="status"></p>
+<form id="login">
+  <label>Email <input id="email" type="email" required autocomplete="username"></label>
+  <label>Password <input id="password" type="password" required minlength="10" autocomplete="current-password"></label>
+  <div class="row"><button class="main">Log in</button><button type="button" id="signup">Unang beses? Gumawa ng account</button></div>
+</form>
+<section id="app" hidden><nav id="tabs"></nav><div id="editor"></div></section>
+</main>
+<div id="bar" hidden><button class="main" id="save">Save</button><a href="/" target="_blank" rel="noopener">Tingnan ang website</a><button id="logout">Log out</button></div>
+<script src="/admin/admin.js"></script>
+</body>
+</html>

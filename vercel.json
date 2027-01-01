@@ -1,11 +1,6 @@
 {
   "redirects": [
     {
-      "source": "/admin:rest(.*)",
-      "destination": "/",
-      "permanent": false
-    },
-    {
       "source": "/generator",
       "destination": "/",
       "permanent": false
