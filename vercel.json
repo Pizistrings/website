@@ -1,8 +1,20 @@
 {
   "redirects": [
-    { "source": "/admin:rest(.*)", "destination": "/", "permanent": false }
+    {
+      "source": "/admin:rest(.*)",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/generator",
+      "destination": "/",
+      "permanent": false
+    }
   ],
   "rewrites": [
-    { "source": "/((?!api/).*)", "destination": "/index.html" }
+    {
+      "source": "/((?!api/).*)",
+      "destination": "/index.html"
+    }
   ]
 }
