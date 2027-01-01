@@ -1,0 +1,8 @@
+{
+  "redirects": [
+    { "source": "/admin:rest(.*)", "destination": "/", "permanent": false }
+  ],
+  "rewrites": [
+    { "source": "/((?!api/).*)", "destination": "/index.html" }
+  ]
+}
